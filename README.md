@@ -106,9 +106,15 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
+## AI Usage
 
-> _Coming soon_
+This project was developed with assistance from ChatGPT and Google Antigravity for:
+- Debugging and troubleshooting
+- Deployment setup and configuration
+- Documentation improvements
+- General development guidance
+
+All final code was reviewed, tested, and understood by me before submission.
 
 ---
 
